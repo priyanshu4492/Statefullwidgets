@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'dart:math';
 
 class DiceRoller extends StatefulWidget {
   const DiceRoller({super.key});
@@ -14,7 +15,8 @@ class _DiceRollerState extends State<DiceRoller> {
 
   void rolldice() {
     setState(() {
-      activediceimage = 'assets/images/dice-5.png';
+      var diceroll = Random().nextInt(6) + 1;
+      activediceimage = 'assets/images/dice-$diceroll.png';
     });
   }
 
